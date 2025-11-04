@@ -43,10 +43,10 @@ BridgeLearn is an intelligent educational Android application designed for 7th-g
 | <img src="screenshots/home.png" width="250"/> | <img src="screenshots/learn.png" width="250"/> | <img src="screenshots/profile.png" width="250"/> |
 | *Main dashboard with subjects and AI prompt* | *Subject-wise learning materials* | *User profile with learning stats and achievements* |
 
-| Quiz Section | Study Groups | Discussion Forums |
-|:----------:|:----------------:|:-----------------:|
-| <img src="screenshots/quiz.png" width="250"/> | <img src="screenshots/studygroups.png" width="250"/> | <img src="screenshots/community.png" width="250"/> |
-| *Intuitive Quiz Section for Practice and Revision* | *Study Groups According to Subjects* | *Discussion Forums for Doubts* |
+| Quiz Section | Discussion Forums |
+|:----------:|:-----------------:|
+| <img src="screenshots/quiz.png" width="250"/> | <img src="screenshots/discussion.png" width="250"/> |
+| *Intuitive Quiz Section for Practice and Revision* | *Discussion Forums for Doubts* |
 
 ## 🚀 Getting Started
 
